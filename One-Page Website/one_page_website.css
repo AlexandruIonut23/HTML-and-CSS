@@ -1,0 +1,21 @@
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    font-width: initial;
+}
+
+h1 {
+    text-shadow: 2px 2px red;
+    font-family: 'Courier New', Courier, monospace;
+}
+.rsvp {
+    background-color: aquamarine;
+    width: 2px 2px;
+    margin-top: 1px 1px;
+    margin-left: 1px 1px;
+    margin-right: 1px 1px;
+    margin-bottom: 2px 2px;
+    border: 10cm;
+    border-radius: 0%;
+    
+}
