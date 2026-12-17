@@ -94,7 +94,7 @@ section {
     display: block;
 }
 
-.conainer {
+.container {
     padding-right: 15px;
     padding-left: 15px;
     margin-right: auto;
@@ -160,9 +160,9 @@ section {
     letter-spacing: 5pt;
     word-spacing: 21pt;
     font-size: 4.5em;
-    text-align: left;
+    text-align: center;
     font-family: imapct, sans-serif;
-    line-height: 2;
+    line-height: 5;
     font-weight: 900;
     border: 5px double #fff;
     padding: 10px;
